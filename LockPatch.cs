@@ -23,7 +23,7 @@ namespace UnbreakableLockpicks
         // (Harmony: three underscores + field name).
         public static bool Prefix(ref float ____lockCurrentMaxAngle)
         {
-            if (!Enabled) return true;      // disabled in config: vanilla behaviour
+            if (!Enabled) return true;      // disabled in config: the angle matters
 
             ____lockCurrentMaxAngle = FullyOpenAngle;
             return false;                   // skip the original calculation
